@@ -1,0 +1,5 @@
+sku_id,store_id,on_hand_qty,on_order_qty,backorder_qty,lead_time_days
+SKU_001,STORE_01,75,40,0,5
+SKU_002,STORE_01,8,0,12,10
+SKU_003,STORE_01,45,20,0,7
+SKU_004,STORE_01,180,0,0,14
